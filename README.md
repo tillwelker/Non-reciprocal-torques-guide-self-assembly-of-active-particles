@@ -1,4 +1,4 @@
-In this folder, you find the Julia files required to reproduce the results of the paper “Non-reciprocal torques guide self-assembly of active particles into clusters with controllable function”
+In this folder, you find the Julia files required to reproduce the results of the paper “Non-reciprocal torques guide self-assembly of active particles into clusters with controllable function”. The code is written using Julia version 1.10.2
 
 -------------
 
